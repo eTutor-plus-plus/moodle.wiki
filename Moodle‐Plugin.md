@@ -11,3 +11,7 @@ The plugin provides five services that are exposed as web services:
 ## Development Hint
 
 After updating the code, increase the version in file `version.php`. Otherwise Moodle won't detect the changes.
+
+[Here](https://www.examulator.com/er/output/index.html) you can find the Moodle Database Schema documentation.
+
+[Here](https://moodledev.io/docs/4.4/apis/subsystems/external) you can find Moodle Documentation for creating external services.
