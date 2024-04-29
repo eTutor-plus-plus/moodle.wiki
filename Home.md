@@ -1,1 +1,1 @@
-Welcome to the moodle wiki!
+This project contains the Moodle-plugin for synchronizing the eTutor tasks as well as a configuration for a preconfigured Moodle-Docker-Image.
