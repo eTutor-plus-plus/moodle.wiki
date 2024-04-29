@@ -2,7 +2,7 @@ In order for tasks to be created, a prototype for the task-type has to be create
 
 ## Task Prototype
 
-Create a new Code-Runner Question and set the following values:
+Create a new Code-Runner Question and set the following values (this has to be done once for each task type by the moodle adminstrator):
 
 | Area                     | Field             | Subfield               | Value                                                             |
 | ------------------------ | ----------------- | ---------------------- | ----------------------------------------------------------------- |
@@ -27,7 +27,7 @@ Create a new Code-Runner Question and set the following values:
 
 ## Task
 
-Create a new Code-Runner Question and set the following values:
+Create a new Code-Runner Question and set the following values (task-creation is normally done automatically by task-administration app):
 
 | Area                     | Field                | Subfield               | Value                                        |
 | ------------------------ | -------------------- | ---------------------- | -------------------------------------------- |
