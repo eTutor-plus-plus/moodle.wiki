@@ -56,7 +56,8 @@ Execute following steps as Moodle administrator in the Moodle System:
         * local_etutorsync_update_question
     3. **Add user** in _Site Administration > Server > Web services > External services > Authorised users_
         * Add the previously created `etutor_sync` user.
-5. **Enable "Multi-language content" filter** in in _Site Administration > Plugins > Filters > Manage Filters_
+5. **Enable "Multi-language content" filter** in _Site Administration > Plugins > Filters > Manage Filters_
+6. **Disable "Convert URLs into links and images" filter** in _Site Administration > Plugins > Filters > Manage Filters_
 
 ## Task-Administration Configuration
 
