@@ -58,6 +58,27 @@ Execute following steps as Moodle administrator in the Moodle System:
         * Add the previously created `etutor_sync` user.
 5. **Enable "Multi-language content" filter** in _Site Administration > Plugins > Filters > Manage Filters_
 6. **Disable "Convert URLs into links and images" filter** in _Site Administration > Plugins > Filters > Manage Filters_
+7. **Create Role "Question Viewer"** in _Site Administration > Users > Permissions > Define roles_
+    1. **Add a new role** in  _Site Administration > Users > Permissions > Define roles_
+        * _Use role or archetype_: No role
+        * _Short name_: Question Viewer
+        * _Custom full name_: Question Viewer
+        * _Custom description_: Allows teachers to view questions from course categories
+        * _Role archetype_: None
+        * _Context types where this role may be assigned_: System, Category
+        * _Allow role assignments_: Nothing
+        * _Allow role overrides_: Nothing
+        * _Allow role switches_: Nothing
+        * _Allow role to view_: Nothing
+        * _Capabilities_: Allow
+            - moodle/question:useall
+            - moodle/question:viewall
+    2. **Assign roles to users** in  _Home > All Courses_
+        1. Click on the requested course
+        2. Click on _More > Permissions_
+        3. In the dropdown select _Assign roles_
+        4. Click on _Question Viewer_
+        5. Add the users that should be able to view questions
 
 ## Task-Administration Configuration
 
