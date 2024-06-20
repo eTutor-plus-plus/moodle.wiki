@@ -74,7 +74,7 @@ Execute following steps as Moodle administrator in the Moodle System:
             - moodle/question:useall
             - moodle/question:viewall
     2. **Assign roles to users** in  _Home > All Courses_
-        1. Click on the requested course
+        1. Click on the requested course category
         2. Click on _More > Permissions_
         3. In the dropdown select _Assign roles_
         4. Click on _Question Viewer_
